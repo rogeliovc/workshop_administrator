@@ -1,0 +1,15 @@
+com/workshop/admin/entity/JobStatus.class
+com/workshop/admin/controller/JobController.class
+com/workshop/admin/config/SecurityConfig.class
+com/workshop/admin/WorkshopAdminApplication.class
+com/workshop/admin/entity/Client.class
+com/workshop/admin/entity/Vehicle.class
+com/workshop/admin/controller/ClientController.class
+com/workshop/admin/repository/ClientRepository.class
+com/workshop/admin/repository/VehicleRepository.class
+com/workshop/admin/dto/DashboardStats.class
+com/workshop/admin/controller/DashboardController.class
+com/workshop/admin/entity/JobItem.class
+com/workshop/admin/controller/VehicleController.class
+com/workshop/admin/entity/Job.class
+com/workshop/admin/repository/JobRepository.class

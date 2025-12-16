@@ -1,0 +1,15 @@
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/WorkshopAdminApplication.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/config/SecurityConfig.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/controller/ClientController.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/controller/DashboardController.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/controller/JobController.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/controller/VehicleController.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/dto/DashboardStats.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/entity/Client.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/entity/Job.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/entity/JobItem.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/entity/JobStatus.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/entity/Vehicle.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/repository/ClientRepository.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/repository/JobRepository.java
+/home/rogeliovc/web/workshop_administrator/backend/src/main/java/com/workshop/admin/repository/VehicleRepository.java
